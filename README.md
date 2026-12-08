@@ -49,6 +49,24 @@ This timeline describes project work, including AI-assisted development, rather 
 
 These counts reflect distinct product/version identifiers in surviving archive filenames, deduplicated across the cloud application, WordPress integration, and website builder. Dates reflect the earliest available archive record for each identifier (UTC), not necessarily the original development date. These are retrospective AI-assisted development records, not GitHub commits, independently tested releases, or lines of code. Missing archives are excluded.
 
+### Historical activity calendar
+
+28 documented archive dates · 365 distinct version records
+
+| Week starting (UTC) | Sun | Mon | Tue | Wed | Thu | Fri | Sat |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 2026-10-25 | ⬜ | 🟨 1 | ⬜ | 🟨 2 | 🟢 18 | 🟢 28 | 🟢 24 |
+| 2026-11-01 | 🟢 20 | 🟢 12 | 🟢 16 | 🟢 18 | 🟨 7 | 🟢 13 | 🟢 11 |
+| 2026-11-08 | 🟨 1 | ⬜ | ⬜ | ⬜ | 🟨 1 | ⬜ | 🟨 1 |
+| 2026-11-15 | 🟨 4 | 🟨 1 | 🟨 1 | ⬜ | ⬜ | 🟨 9 | 🟨 2 |
+| 2026-11-22 | ⬜ | 🟨 1 | 🟩 36 | ⬜ | ⬜ | ⬜ | 🟨 1 |
+| 2026-11-29 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 🟩 39 | 🟨 9 |
+| 2026-12-06 | 🟩 46 | 🟩 35 | 🟨 8 | — | — | — | — |
+
+⬜ No surviving record · 🟨 1–9 · 🟢 10–29 · 🟩 30+
+
+This is a retrospective archive activity calendar, separate from GitHub's native contribution graph. Missing records do not imply inactivity.
+
 ## Professional focus
 
 - AI-assisted software product development and SaaS innovation
