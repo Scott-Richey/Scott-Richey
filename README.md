@@ -38,24 +38,33 @@ This timeline describes project work, including AI-assisted development, rather 
 
 ## Historical development activity
 
-**278 builds were reported for October 23–November 10, 2026.** The recovered daily table contains 278 recorded iterations across 18 dates. Later dates are being reconstructed from completed Cloud download messages and prior daily reports. This is a personal activity record, not GitHub contributions.
+**Approximately 1,103 Ruction Elements Cloud development builds** · October 23 – December 8, 2026
 
-### Historical activity calendar
+![Estimated builds](https://img.shields.io/badge/Estimated%20builds-1%2C103-238636?style=flat-square) ![Calendar days](https://img.shields.io/badge/Calendar%20days-47-1769E0?style=flat-square) ![Estimated builds per day](https://img.shields.io/badge/Estimated%20builds%2Fday-23.5-1769E0?style=flat-square)
 
-| Week starting | Sun | Mon | Tue | Wed | Thu | Fri | Sat |
+| Month | Estimated builds |
+| --- | ---: |
+| October 23–31 | 176 |
+| November | 756 |
+| December 1–8 | 171 |
+| **Total** | **1,103** |
+
+### Historical activity calendar — estimated Cloud builds
+
+| Week starting (Houston local dates) | Sun | Mon | Tue | Wed | Thu | Fri | Sat |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 2026-10-18 | — | — | — | — | — | 🟩 1 | ? |
-| 2026-10-25 | 🟩 7 | 🟩 5 | 🟩 5 | 🟩 16 | 🟩 25 | 🟩 25 | 🟩 22 |
-| 2026-11-01 | 🟩 15 | 🟩 15 | 🟩 18 | 🟩 23 | 🟩 15 | 🟩 13 | 🟩 20 |
-| 2026-11-08 | 🟩 10 | 🟩 29 | 🟩 14 | 🟨 7+ | 🟨 10+ | 🟨 8+ | ? |
-| 2026-11-15 | 🟨 3+ | 🟨 2+ | ? | 🟨 3+ | 🟨 6+ | 🟨 8+ | 🟨 8+ |
-| 2026-11-22 | 🟨 5+ | ? | 🟨 32+ | 🟨 2+ | 🟨 10+ | 🟨 4+ | ? |
-| 2026-11-29 | 🟨 1+ | 🟨 5+ | 🟨 3+ | ? | ? | 🟨 1+ | ? |
-| 2026-12-06 | 🟨 3+ | 🟨 4+ | ? | — | — | — | — |
+| 2026-10-18 | — | — | — | — | — | 🟨 2 | ⬜ 0 |
+| 2026-10-25 | 🟨 13 | 🟨 9 | 🟨 9 | 🟢 29 | 🟩 45 | 🟩 44 | 🟢 25 |
+| 2026-11-01 | 🟨 17 | 🟨 17 | 🟢 20 | 🟢 26 | 🟨 17 | 🟨 15 | 🟢 23 |
+| 2026-11-08 | 🟨 11 | 🟢 33 | 🟨 17 | 🟨 15 | 🟨 18 | 🟨 15 | 🟢 20 |
+| 2026-11-15 | 🟨 12 | 🟢 29 | 🟩 44 | 🟢 37 | 🟢 35 | 🟩 41 | 🟢 32 |
+| 2026-11-22 | 🟢 28 | 🟢 28 | 🟩 50 | 🟢 29 | 🟢 23 | 🟨 15 | 🟢 33 |
+| 2026-11-29 | 🟢 34 | 🟢 22 | 🟨 13 | 🟢 20 | 🟨 15 | 🟨 11 | 🟢 30 |
+| 2026-12-06 | 🟩 45 | 🟢 27 | 🟨 10 | — | — | — | — |
 
-🟩 Earlier daily report · 🟨 Partial documented minimum · ? Daily count not yet established.
+⬜ 0 · 🟨 1–19 · 🟢 20–39 · 🟩 40+
 
-**Method:** One completed development iteration, not one file. Paired WordPress downloads and repeated downloads are not counted separately. No build batches assigned to their handoff date. Original report dates are retained; later recovered download timestamps are grouped by UTC. Missing counts are unknown, not zero. The previous November 24 figure of 86 was an archive/handoff grouping error; the contemporaneous report documented at least 32 Cloud builds that day. These figures are retrospective and have not yet been exhaustively audited against all conversations.
+*Estimate only — not an audited build ledger.* Daily allocations reproduce the supplied December 8 development-history report; individual dates and counts are not independently verified. The total assumes one build per version increment from v0.1.00 through v0.12.02 inclusive, with no skips or reuse. Separate WordPress and Ruction Builder releases are excluded. This custom calendar represents estimated AI-assisted development activity, not GitHub's native contribution graph. An audit of the conversation export is pending.
 
 ## Professional focus
 
