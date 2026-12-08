@@ -11,7 +11,6 @@ I build AI-assisted software products and digital experiences that connect marke
 | Project | Focus |
 | --- | --- |
 | **Ruction Elements** | AI-powered marketing intelligence and revenue attribution platform, currently in development. |
-| **Ructy AI** | Conversational business intelligence assistant within Ruction Elements, designed to help businesses understand their marketing performance and identify opportunities. |
 | **Ruction Builder** | Independent WordPress theme and visual website builder, currently in development. |
 | **Ruction: The Golden Tablet** | Commercial 3D adventure game developed with Unity and distributed internationally. |
 
@@ -32,8 +31,8 @@ I build AI-assisted software products and digital experiences that connect marke
 ## Development journey
 
 - **October 2026:** Marketing intelligence platform development and analytics integrations.
-- **November 2026:** Continued SaaS development, conversational AI, attribution, and visual website builder development.
-- **December 2026:** Continued work on attribution reliability, AI capabilities, integration testing, and product readiness.
+- **November 2026:** Continued SaaS development, marketing analytics, and visual website builder development.
+- **December 2026:** Continued work on software reliability, integration testing, and product readiness.
 
 This timeline describes project work, including AI-assisted development, rather than historical GitHub contributions.
 
