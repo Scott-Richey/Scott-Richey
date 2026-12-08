@@ -36,6 +36,19 @@ I build AI-assisted software products and digital experiences that connect marke
 
 This timeline describes project work, including AI-assisted development, rather than historical GitHub contributions.
 
+## Historical development activity
+
+**365 distinct software version records identified in surviving development archives** (October 26 – December 8, 2026).
+
+| Archive record month | Distinct versions |
+| --- | ---: |
+| October 2026 | 73 |
+| November 2026 | 155 |
+| December 1–8, 2026 | 137 |
+| **Total** | **365** |
+
+These counts reflect distinct product/version identifiers in surviving archive filenames, deduplicated across the cloud application, WordPress integration, and website builder. Dates reflect the earliest available archive record for each identifier (UTC), not necessarily the original development date. These are retrospective AI-assisted development records, not GitHub commits, independently tested releases, or lines of code. Missing archives are excluded.
+
 ## Professional focus
 
 - AI-assisted software product development and SaaS innovation
