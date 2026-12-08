@@ -38,34 +38,32 @@ This timeline describes project work, including AI-assisted development, rather 
 
 ## Historical development activity
 
-**365 distinct software version records identified in surviving development archives** (October 26 – December 8, 2026).
+**479 distinct software version records recovered** from surviving development archives, dated build closeouts and technical handoffs (October 26 – December 8, 2026).
 
-| Archive record month | Distinct versions |
+| Recorded activity month | Distinct versions |
 | --- | ---: |
 | October 2026 | 73 |
-| November 2026 | 155 |
-| December 1–8, 2026 | 137 |
-| **Total** | **365** |
-
-These counts reflect distinct product/version identifiers in surviving archive filenames, deduplicated across the cloud application, WordPress integration, and website builder. Dates reflect the earliest available archive record for each identifier (UTC), not necessarily the original development date. These are retrospective AI-assisted development records, not GitHub commits, independently tested releases, or lines of code. Missing archives are excluded.
+| November 2026 | 268 |
+| December 1–8, 2026 | 138 |
+| **Total** | **479** |
 
 ### Historical activity calendar
 
-28 documented archive dates · 365 distinct version records
+40 documented activity dates · 479 distinct version records
 
 | Week starting (UTC) | Sun | Mon | Tue | Wed | Thu | Fri | Sat |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 2026-10-25 | ⬜ | 🟨 1 | ⬜ | 🟨 2 | 🟢 18 | 🟢 28 | 🟢 24 |
 | 2026-11-01 | 🟢 20 | 🟢 12 | 🟢 16 | 🟢 18 | 🟨 7 | 🟢 13 | 🟢 11 |
-| 2026-11-08 | 🟨 1 | ⬜ | ⬜ | ⬜ | 🟨 1 | ⬜ | 🟨 1 |
-| 2026-11-15 | 🟨 4 | 🟨 1 | 🟨 1 | ⬜ | ⬜ | 🟨 9 | 🟨 2 |
-| 2026-11-22 | ⬜ | 🟨 1 | 🟩 36 | ⬜ | ⬜ | ⬜ | 🟨 1 |
-| 2026-11-29 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 🟩 39 | 🟨 9 |
+| 2026-11-08 | 🟨 1 | 🟨 9 | 🟨 3 | 🟨 1 | 🟨 2 | 🟨 7 | 🟨 2 |
+| 2026-11-15 | 🟨 6 | 🟨 5 | 🟨 3 | 🟨 5 | 🟨 9 | 🟢 13 | 🟨 6 |
+| 2026-11-22 | 🟨 2 | 🟨 1 | 🟩 86 | 🟨 3 | 🟨 2 | 🟨 2 | 🟨 1 |
+| 2026-11-29 | ⬜ | 🟨 2 | ⬜ | ⬜ | 🟨 1 | 🟩 39 | 🟨 9 |
 | 2026-12-06 | 🟩 46 | 🟩 35 | 🟨 8 | — | — | — | — |
 
-⬜ No surviving record · 🟨 1–9 · 🟢 10–29 · 🟩 30+
+⬜ No recovered record · 🟨 1–9 · 🟢 10–29 · 🟩 30+
 
-This is a retrospective archive activity calendar, separate from GitHub's native contribution graph. Missing records do not imply inactivity.
+Counts are deduplicated by product and version. Dates use the earliest recovered evidence in UTC: archive records, reported build closeouts or dated handoff checkpoints. Where a handoff confirms a batch but individual dates are unavailable, the handoff date is used; this does not imply all builds occurred that day. This is an incomplete retrospective record of AI-assisted development activity, separate from GitHub's native contribution graph; missing records do not imply inactivity. It does not represent independently verified releases, deployments or original Git commits.
 
 ## Professional focus
 
