@@ -38,32 +38,24 @@ This timeline describes project work, including AI-assisted development, rather 
 
 ## Historical development activity
 
-**479 distinct software version records recovered** from surviving development archives, dated build closeouts and technical handoffs (October 26 – December 8, 2026).
-
-| Recorded activity month | Distinct versions |
-| --- | ---: |
-| October 2026 | 73 |
-| November 2026 | 268 |
-| December 1–8, 2026 | 138 |
-| **Total** | **479** |
+**278 builds were reported for October 23–November 10, 2026.** The recovered daily table contains 278 recorded iterations across 18 dates. Later dates are being reconstructed from completed Cloud download messages and prior daily reports. This is a personal activity record, not GitHub contributions.
 
 ### Historical activity calendar
 
-40 documented activity dates · 479 distinct version records
-
-| Week starting (UTC) | Sun | Mon | Tue | Wed | Thu | Fri | Sat |
+| Week starting | Sun | Mon | Tue | Wed | Thu | Fri | Sat |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 2026-10-25 | ⬜ | 🟨 1 | ⬜ | 🟨 2 | 🟢 18 | 🟢 28 | 🟢 24 |
-| 2026-11-01 | 🟢 20 | 🟢 12 | 🟢 16 | 🟢 18 | 🟨 7 | 🟢 13 | 🟢 11 |
-| 2026-11-08 | 🟨 1 | 🟨 9 | 🟨 3 | 🟨 1 | 🟨 2 | 🟨 7 | 🟨 2 |
-| 2026-11-15 | 🟨 6 | 🟨 5 | 🟨 3 | 🟨 5 | 🟨 9 | 🟢 13 | 🟨 6 |
-| 2026-11-22 | 🟨 2 | 🟨 1 | 🟩 86 | 🟨 3 | 🟨 2 | 🟨 2 | 🟨 1 |
-| 2026-11-29 | ⬜ | 🟨 2 | ⬜ | ⬜ | 🟨 1 | 🟩 39 | 🟨 9 |
-| 2026-12-06 | 🟩 46 | 🟩 35 | 🟨 8 | — | — | — | — |
+| 2026-10-18 | — | — | — | — | — | 🟩 1 | ? |
+| 2026-10-25 | 🟩 7 | 🟩 5 | 🟩 5 | 🟩 16 | 🟩 25 | 🟩 25 | 🟩 22 |
+| 2026-11-01 | 🟩 15 | 🟩 15 | 🟩 18 | 🟩 23 | 🟩 15 | 🟩 13 | 🟩 20 |
+| 2026-11-08 | 🟩 10 | 🟩 29 | 🟩 14 | 🟨 7+ | 🟨 10+ | 🟨 8+ | ? |
+| 2026-11-15 | 🟨 3+ | 🟨 2+ | ? | 🟨 3+ | 🟨 6+ | 🟨 8+ | 🟨 8+ |
+| 2026-11-22 | 🟨 5+ | ? | 🟨 32+ | 🟨 2+ | 🟨 10+ | 🟨 4+ | ? |
+| 2026-11-29 | 🟨 1+ | 🟨 5+ | 🟨 3+ | ? | ? | 🟨 1+ | ? |
+| 2026-12-06 | 🟨 3+ | 🟨 4+ | ? | — | — | — | — |
 
-⬜ No recovered record · 🟨 1–9 · 🟢 10–29 · 🟩 30+
+🟩 Earlier daily report · 🟨 Partial documented minimum · ? Daily count not yet established.
 
-Counts are deduplicated by product and version. Dates use the earliest recovered evidence in UTC: archive records, reported build closeouts or dated handoff checkpoints. Where a handoff confirms a batch but individual dates are unavailable, the handoff date is used; this does not imply all builds occurred that day. This is an incomplete retrospective record of AI-assisted development activity, separate from GitHub's native contribution graph; missing records do not imply inactivity. It does not represent independently verified releases, deployments or original Git commits.
+**Method:** One completed development iteration, not one file. Paired WordPress downloads and repeated downloads are not counted separately. No build batches assigned to their handoff date. Original report dates are retained; later recovered download timestamps are grouped by UTC. Missing counts are unknown, not zero. The previous November 24 figure of 86 was an archive/handoff grouping error; the contemporaneous report documented at least 32 Cloud builds that day. These figures are retrospective and have not yet been exhaustively audited against all conversations.
 
 ## Professional focus
 
