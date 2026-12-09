@@ -6,6 +6,18 @@ I build AI-assisted software products and digital experiences that connect marke
 
 [![Ruction Elements](https://img.shields.io/badge/Ruction%20Elements-Website-1769E0?style=flat-square)](https://ructionelements.com)
 
+## Development activity
+
+[![Recovered historical development activity — 769 retrospective documentation commits](assets/development-activity.svg)](https://github.com/Scott-Richey#contribution-activity)
+
+**769 documented Cloud version deliveries** · 37 recorded dates · October 29 – December 8, 2026.
+
+| Oct 2026 | Nov 2026 | Dec 1–8, 2026 |
+| ---: | ---: | ---: |
+| 48 | 564 | 157 |
+
+Snapshot of retrospective documentation commits imported from dated conversation-export records. These are not original source-code commits or independently verified production releases. The earlier 1,103-build estimate is not an audited total. [Official GitHub contribution activity](https://github.com/Scott-Richey#contribution-activity) appears below the profile README and updates independently.
+
 ## Featured projects
 
 | Project | Focus |
@@ -35,36 +47,6 @@ I build AI-assisted software products and digital experiences that connect marke
 - **December 2026:** Continued work on software reliability, integration testing, and product readiness.
 
 This timeline describes project work, including AI-assisted development, rather than historical GitHub contributions.
-
-## Historical development activity
-
-**Approximately 1,103 Ruction Elements Cloud development builds** · October 23 – December 8, 2026
-
-![Estimated builds](https://img.shields.io/badge/Estimated%20builds-1%2C103-238636?style=flat-square) ![Calendar days](https://img.shields.io/badge/Calendar%20days-47-1769E0?style=flat-square) ![Estimated builds per day](https://img.shields.io/badge/Estimated%20builds%2Fday-23.5-1769E0?style=flat-square)
-
-| Month | Estimated builds |
-| --- | ---: |
-| October 23–31 | 176 |
-| November | 756 |
-| December 1–8 | 171 |
-| **Total** | **1,103** |
-
-### Historical activity calendar — estimated Cloud builds
-
-| Week starting (Houston local dates) | Sun | Mon | Tue | Wed | Thu | Fri | Sat |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 2026-10-18 | — | — | — | — | — | 🟨 2 | ⬜ 0 |
-| 2026-10-25 | 🟨 13 | 🟨 9 | 🟨 9 | 🟢 29 | 🟩 45 | 🟩 44 | 🟢 25 |
-| 2026-11-01 | 🟨 17 | 🟨 17 | 🟢 20 | 🟢 26 | 🟨 17 | 🟨 15 | 🟢 23 |
-| 2026-11-08 | 🟨 11 | 🟢 33 | 🟨 17 | 🟨 15 | 🟨 18 | 🟨 15 | 🟢 20 |
-| 2026-11-15 | 🟨 12 | 🟢 29 | 🟩 44 | 🟢 37 | 🟢 35 | 🟩 41 | 🟢 32 |
-| 2026-11-22 | 🟢 28 | 🟢 28 | 🟩 50 | 🟢 29 | 🟢 23 | 🟨 15 | 🟢 33 |
-| 2026-11-29 | 🟢 34 | 🟢 22 | 🟨 13 | 🟢 20 | 🟨 15 | 🟨 11 | 🟢 30 |
-| 2026-12-06 | 🟩 45 | 🟢 27 | 🟨 10 | — | — | — | — |
-
-⬜ 0 · 🟨 1–19 · 🟢 20–39 · 🟩 40+
-
-*Estimate only — not an audited build ledger.* Daily allocations reproduce the supplied December 8 development-history report; individual dates and counts are not independently verified. The total assumes one build per version increment from v0.1.00 through v0.12.02 inclusive, with no skips or reuse. Separate WordPress and Ruction Builder releases are excluded. This custom calendar represents estimated AI-assisted development activity, not GitHub's native contribution graph. An audit of the conversation export is pending.
 
 ## Professional focus
 
